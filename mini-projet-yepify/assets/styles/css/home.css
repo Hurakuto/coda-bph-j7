@@ -1,0 +1,92 @@
+/* Styles spécifiques pour la page d'accueil */
+html {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    background: var(--gradient-top-left);
+}
+
+main {
+    margin-left: 10rem;
+    gap: 20%;
+    display: flex;
+    justify-content: start;
+}
+
+#title {
+    width: 35%;
+    margin-top: 15%;
+    font-size: 1.75rem;
+    font-weight: 600;
+}
+
+h1 {
+    margin-bottom: -7.5%;
+}
+
+#musics {
+    border-radius: 4px;
+    background-color: rgba(70, 66, 150, 0.2);
+    margin-top: 10%;
+    width: 26%;
+}
+
+#sub-title>div>h5 {
+    color: var(--palatinate-purple);
+    font-size: 1.1rem;
+    margin-bottom: -8%;
+    padding-bottom: -2%;
+}
+
+h4{
+    color: var(--neon-blue);
+    font-size: 1.2rem;
+}
+
+#sub-title {
+    padding-left: 5%; margin-top: -2%;
+    display: flex;
+    border-bottom: solid 1.8px rgba(100, 223, 223, 0.6);
+}
+
+#sub-title>h5 {
+    font-weight: 900 !important;
+}
+#sub-title>#tree{
+    margin-top: 6%; margin-left: 20%;
+    width: 22%;
+    height: 100%;
+    padding-bottom: 1%;
+}
+
+.play{
+    width: 7%;
+    margin-top: 3%;
+    margin-left: 7%;
+    height: 50%;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+#musics>div:not(#sub-title, #last){
+    border-bottom: solid 1.5px rgba(116, 0, 184, 0.8);
+}
+#musics>div:not(#sub-title){
+    display: flex;
+    height: 50px;
+}
+#first>h5{
+    margin-top: 3.5%;
+    margin-left: 5%;
+    margin-bottom: 0%;
+    font-size: 1rem;
+}
+#musics > div:not(#first) > h5 {
+    margin-left: 5%;
+    font-size: 0.8rem;
+    padding-top: 0.5%;
+    margin-top: 3.5%;
+    margin-bottom: 0%;
+    color: rgba(255, 255, 255, 0.8);
+}

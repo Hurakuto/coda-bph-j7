@@ -1,0 +1,14 @@
+/* Styles spécifiques pour la page des tarifs */
+html {
+    height: 100%;
+    margin: 0;
+}
+body {
+    background: var(--gradient-top-bottom);
+}
+#h1 {
+    display: flex;
+    justify-content: center;
+}
+h1 {
+}
